@@ -1,0 +1,15 @@
+[project]
+name = "airesearcher"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Vikraman, Vijayasankar", email = "vijayasankar.vikraman@hrblock.com"},
+]
+dependencies = ["llama-index>=0.13.4", "python-dotenv>=1.1.1", "notebook>=7.4.5", "torch>=2.8.0"]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
